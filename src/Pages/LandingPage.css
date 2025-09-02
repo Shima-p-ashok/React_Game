@@ -1,0 +1,82 @@
+.landing-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://images.unsplash.com/photo-1604079628040-9433a86d0f6b?auto=format&fit=crop&w=1350&q=80")
+              no-repeat center center/cover;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 2rem; /* same spacing like game page */
+}
+
+.landing-content {
+  background: #fff;
+  padding: 2rem;               /* uniform padding */
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+  max-width: 900px;            /* wider for two sections */
+  display: flex;               /* two-column layout */
+  gap: 2rem;                   /* space between sections */
+  align-items: center;
+}
+
+.landing-image {
+  flex: 1;
+}
+
+.landing-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.landing-info {
+  flex: 1;
+  text-align: left;
+}
+
+.landing-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: #422637;
+}
+
+.landing-subtitle {
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.instructions h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.instructions ul {
+  list-style: none;
+  padding: 0;
+}
+
+.instructions li {
+  font-size: 0.95rem;
+  padding: 0.4rem 0;
+}
+
+.get-started-btn {
+  background: #8d426e;
+  color: white;
+  font-size: 1.1rem;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 1.5rem;
+}
+
+.get-started-btn:hover {
+  background: #422637;
+}
